@@ -163,7 +163,7 @@ OC.L10N.register(
     "This event's repeating rule is not supported yet." : "Upprepningsregeln för den här händelsen stöds ännu inte.",
     "Support for advanced rules will be added with subsequent updates." : "Stöd för avancerade regler kommer i senare uppdateringar.",
     "Reset repeating rule" : "Återställ upprepningsregeln",
-    "Repeat every:" : "Repetera varje ...",
+    "Repeat every:" : "Upprepa varje:",
     "Repeat on:" : "Repetera vid:",
     "Repeat on every:" : "Repetera vid varje:",
     "of each month" : "för varje månad",
