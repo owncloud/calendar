@@ -36,7 +36,7 @@ OC.L10N.register(
     "Confirmed" : "Bekräftad",
     "Tentative" : "Preliminär",
     "Cancelled" : "Avbruten",
-    "Please add a title." : "Lägg till en titel",
+    "Please add a title." : "Lägg till en titel.",
     "Please select a calendar." : "Välj en kalender.",
     "The event can not end before it starts." : "Händelsen kan inte sluta innan den börjar.",
     "Global" : "Global",
